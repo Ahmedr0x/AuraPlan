@@ -1,0 +1,6 @@
+{
+  "name": "AuraPlan",
+  "description": "An advanced, unified desktop productivity dashboard combining a Smart Alarm System, Sound Library, Interactive To-Do Manager, Daily Time Planner, Pomodoro Focus mode, and stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
